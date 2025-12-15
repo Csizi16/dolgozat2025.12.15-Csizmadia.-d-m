@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\bin\Debug\Doga12.15.exe.config
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\bin\Debug\Doga12.15.exe
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\bin\Debug\Doga12.15.pdb
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\obj\Debug\Doga12.15.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\obj\Debug\Doga12.15.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\obj\Debug\Doga12.15.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\obj\Debug\Doga12.15.exe
+C:\Users\tanulo\source\repos\Doga12.15\Doga12.15\obj\Debug\Doga12.15.pdb
